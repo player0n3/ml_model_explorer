@@ -1,0 +1,56 @@
+📋 SPIDERFOOT SETUP FOR YOUR MAC - STEP BY STEP INSTRUCTIONS
+================================================================
+
+🎯 GOAL: Get SpiderFoot running on your Mac with a simple setup
+
+📥 STEP 1: COPY FILES TO YOUR MAC
+----------------------------------
+1. Copy the setup script from this workspace to your Mac
+2. Save it in your SpiderFoot directory as "setup_spiderfoot_for_mac.sh"
+
+📂 STEP 2: NAVIGATE TO SPIDERFOOT ON YOUR MAC
+----------------------------------------------
+Open Terminal and run:
+   cd ~/spiderfoot
+   # (or wherever your SpiderFoot directory is located)
+
+🔧 STEP 3: RUN THE SETUP SCRIPT
+--------------------------------
+   chmod +x setup_spiderfoot_for_mac.sh
+   ./setup_spiderfoot_for_mac.sh
+
+🚀 STEP 4: START SPIDERFOOT
+----------------------------
+After setup completes, run:
+   ./start_spiderfoot.sh
+
+   OR manually:
+   python3 sfwebui.py
+
+🌐 STEP 5: ACCESS SPIDERFOOT
+-----------------------------
+Open your web browser and go to:
+   http://127.0.0.1:5001
+
+🛠️ ALTERNATIVE MANUAL STEPS (if script fails):
+-----------------------------------------------
+1. cd ~/spiderfoot
+2. pip3 install --user -r requirements.txt
+3. python3 sfwebui.py
+
+🆘 TROUBLESHOOTING:
+-------------------
+- If "python3" not found: brew install python3
+- If "pip" not found: curl https://bootstrap.pypa.io/get-pip.py | python3
+- If port 5001 busy: lsof -i :5001 (then kill the process)
+- If permission errors: add --user flag to pip commands
+
+🎯 FIRST SCAN TARGETS TO TRY:
+-----------------------------
+- Domain: example.com
+- IP: 8.8.8.8
+- Email: test@example.com
+
+⚠️ LEGAL REMINDER:
+------------------
+Only scan targets you own or have permission to investigate!
